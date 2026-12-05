@@ -1,36 +1,89 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Social Development Events Platform
+
+A responsive web application that helps people discover, create, and participate in social development events and community initiatives.
+
+## Live Demo
+
+- **Frontend:** https://social-development-events-client-orpin.vercel.app
+- **Backend:** https://social-development-events-server.onrender.com
+
+## Features
+
+- Responsive and modern user interface
+- User registration and login with Better Auth
+- Browse upcoming social development events
+- Search events by title
+- Filter events by category
+- View detailed event information
+- Create, update, and delete events
+- Join events and view joined events
+- Protected routes for authenticated users
+- Light and Dark theme toggle
+- Loading skeletons
+- Form validation and success/error notifications
+
+## Technologies Used
+
+- Next.js 16
+- React 19
+- Tailwind CSS 4
+- Better Auth
 
 ## Getting Started
 
-First, run the development server:
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+### 2. Navigate to the Client Directory
+
+```bash
+cd client
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Environment Variables
+
+Create a `.env.local` file in the client root directory:
+
+```env
+NEXT_PUBLIC_API_URL=http://localhost:8000
+```
+
+For production, the frontend uses the deployed backend URL:
+
+```env
+NEXT_PUBLIC_API_URL=https://social-development-events-server.onrender.com
+```
+
+### 5. Run the Development Server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000 in your browser.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Available Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command         | Description              |
+| --------------- | ------------------------ |
+| `npm run dev`   | Start development server |
+| `npm run build` | Build the application    |
+| `npm run start` | Start production server  |
+| `npm run lint`  | Run ESLint               |
 
-## Learn More
+## Related Project
 
-To learn more about Next.js, take a look at the following resources:
+The backend is built with Express.js and MongoDB. Better Auth handles user authentication and session management.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Author
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Social Development Events Platform — Assignment 8
